@@ -1,0 +1,5 @@
+Turing/
+logs/
+*.vtk
+*.mat
+.DS_Store
